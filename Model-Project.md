@@ -1,5 +1,5 @@
 <html><body>
-<!--StartFragment--><h2 data-sourcepos="1:1-1:26">Projet)</h2><p data-sourcepos="3:1-3:124">Ce document détaille le modèle <code>Projet</code> (Project) de l'application, qui permet de gérer les projets des utilisateurs.</p><h3 data-sourcepos="5:1-5:20">Champs du modèle</h3><div class="horizontal-scroll-wrapper">
+<!--StartFragment--><h2 data-sourcepos="1:1-1:26">Projet</h2><p data-sourcepos="3:1-3:124">Ce document détaille le modèle <code>Projet</code> (Project) de l'application, qui permet de gérer les projets des utilisateurs.</p><h3 data-sourcepos="5:1-5:20">Champs du modèle</h3><div class="horizontal-scroll-wrapper">
 <div class="table-block-component">
 
 Champ | Type | Description
