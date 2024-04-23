@@ -1,5 +1,5 @@
 # Utilisateurs
-Ce modèle représente les utilisateurs de votre application. Il stocke leurs informations d'identification, un mot de passe avec un salage, son rôle, son année d'école.
+Ce modèle représente les utilisateurs de l'application. Il stocke leurs informations d'identification, un mot de passe avec un salage, son rôle, son année d'école.
 
 Champ | Type | Description
 -- | -- | --
